@@ -1,11 +1,25 @@
 {
-  "slot": "2026-11-30",
+  "slot": "2026-12-01",
   "window": {
-    "from": "2026-11-24",
-    "to": "2026-11-30"
+    "from": "2026-11-25",
+    "to": "2026-12-01"
   },
-  "generated_at": "2026-11-30T19:18:19-06:00",
+  "generated_at": "2026-12-01T19:17:07-06:00",
   "entries": [
+    {
+      "id": "apple:200688111",
+      "company": "Apple",
+      "title": "Senior Software Platform Engineer, Apple Pay",
+      "type": "Infra/Platform",
+      "location": "Shanghai",
+      "location_unverified": false,
+      "posted": "2026-12-01",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200688111/senior-software-platform-engineer-apple-pay",
+      "similarity": 79,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
     {
       "id": "amazon:10617177",
       "company": "Amazon",
@@ -63,18 +77,32 @@
       "last_seen": "2026-11-27"
     },
     {
-      "id": "amazon:10613237",
-      "company": "Amazon",
-      "title": "Sr. Software Development Engineer, Development Environment ",
-      "type": "SDE",
-      "location": "Arlington, Virginia, USA",
+      "id": "apple:200695577",
+      "company": "Apple",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "type": "SWE",
+      "location": "Austin",
       "location_unverified": false,
-      "posted": "2026-11-24",
+      "posted": "2026-12-01",
       "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10613237/sr-software-development-engineer-development-environment",
+      "url": "https://jobs.apple.com/en-us/details/200695577/software-engineer-distributed-systems-reliability-infrastructure-services",
       "similarity": 77,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "apple:200697073",
+      "company": "Apple",
+      "title": "Software Engineer - Darwin Server, Core OS ",
+      "type": "SWE",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-01",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697073/software-engineer-darwin-server-core-os",
+      "similarity": 77,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
       "id": "apple:200697131",
@@ -147,18 +175,32 @@
       "last_seen": "2026-11-30"
     },
     {
-      "id": "apple:200696624",
-      "company": "Apple",
-      "title": "Senior Software Engineer, App Intelligence Experience",
-      "type": "SWE",
-      "location": "Cambridge",
+      "id": "amazon:10617444",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, AWS Invoicing",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
       "location_unverified": false,
-      "posted": "2026-11-24",
+      "posted": "2026-12-01",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200696624/senior-software-engineer-app-intelligence-experience",
+      "url": "https://www.amazon.jobs/en/jobs/10617444/software-development-engineer-ii-aws-invoicing",
       "similarity": 76,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "apple:200697094",
+      "company": "Apple",
+      "title": "Systems Software Engineer - Power Triage",
+      "type": "SWE",
+      "location": "San Diego",
+      "location_unverified": false,
+      "posted": "2026-12-01",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697094/systems-software-engineer-power-triage",
+      "similarity": 76,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
       "id": "coinbase:8417630",
@@ -173,20 +215,6 @@
       "similarity": 76,
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25"
-    },
-    {
-      "id": "microsoft:1970393557076034",
-      "company": "Microsoft",
-      "title": "Software Engineer II - AI Infrastructure",
-      "type": "SWE",
-      "location": "Redmond, WA, US",
-      "location_unverified": false,
-      "posted": "2026-11-24",
-      "salary": "$102k–$219k",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557076034",
-      "similarity": 76,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
     },
     {
       "id": "nvidia:JR2022783",
@@ -217,48 +245,6 @@
       "last_seen": "2026-11-30"
     },
     {
-      "id": "amazon:10612077",
-      "company": "Amazon",
-      "title": "Software Dev Engineer III - AMZ10563921",
-      "type": "SDE",
-      "location": "Portland, Oregon, USA",
-      "location_unverified": false,
-      "posted": "2026-11-23",
-      "salary": "$179k–$227k",
-      "url": "https://www.amazon.jobs/en/jobs/10612077/software-dev-engineer-iii-amz10563921",
-      "similarity": 75,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
-    },
-    {
-      "id": "amazon:10612756",
-      "company": "Amazon",
-      "title": "Senior Software Development Engineer, Validation Tools and Infrastructure - Annapurna Labs",
-      "type": "SDE",
-      "location": "Austin, Texas, USA",
-      "location_unverified": false,
-      "posted": "2026-11-24",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10612756/senior-software-development-engineer-validation-tools-and-infrastructure-annapurna-labs",
-      "similarity": 75,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
-    },
-    {
-      "id": "amazon:10612828",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Security Automation",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-11-24",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10612828/software-development-engineer-ii-security-automation",
-      "similarity": 75,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24"
-    },
-    {
       "id": "amazon:10614118",
       "company": "Amazon",
       "title": "Software Development Engineer, BigMesh, Traffic Engineering",
@@ -285,6 +271,20 @@
       "similarity": 75,
       "first_seen": "2026-11-29",
       "last_seen": "2026-11-29"
+    },
+    {
+      "id": "amazon:10616563",
+      "company": "Amazon",
+      "title": "Software Dev Engineer II, AWS Organisations",
+      "type": "SDE",
+      "location": "Santa Clara, California, USA",
+      "location_unverified": false,
+      "posted": "2026-11-30",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10616563/software-dev-engineer-ii-aws-organisations",
+      "similarity": 75,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
     }
   ]
 }
