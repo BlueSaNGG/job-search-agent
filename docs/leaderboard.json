@@ -1,11 +1,25 @@
 {
-  "slot": "2026-12-02",
+  "slot": "2026-12-03",
   "window": {
-    "from": "2026-11-26",
-    "to": "2026-12-02"
+    "from": "2026-11-27",
+    "to": "2026-12-03"
   },
-  "generated_at": "2026-12-02T19:18:39-06:00",
+  "generated_at": "2026-12-03T19:15:14-06:00",
   "entries": [
+    {
+      "id": "amazon:10618517",
+      "company": "Amazon",
+      "title": "Software Dev Engineer, ASBX - Pipelines",
+      "type": "SDE",
+      "location": "Atlanta, Georgia, USA",
+      "location_unverified": false,
+      "posted": "2026-12-02",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10618517/software-dev-engineer-asbx-pipelines",
+      "similarity": 79,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
     {
       "id": "apple:200688111",
       "company": "Apple",
@@ -49,6 +63,20 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "apple:200689510",
+      "company": "Apple",
+      "title": "Build and Release Engineer - HSS",
+      "type": "Infra/Platform",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-03",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200689510/build-and-release-engineer-hss",
+      "similarity": 78,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
       "id": "apple:200697132",
       "company": "Apple",
       "title": "Senior Software Development Engineer, Production Engineering - Tech Ops",
@@ -75,6 +103,20 @@
       "similarity": 78,
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27"
+    },
+    {
+      "id": "amazon:10619577",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Data Center Builder Tools",
+      "type": "SDE",
+      "location": "Denver, Colorado, USA",
+      "location_unverified": false,
+      "posted": "2026-12-03",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10619577/software-development-engineer-data-center-builder-tools",
+      "similarity": 77,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "id": "apple:200695577",
@@ -119,6 +161,20 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "apple:200697359",
+      "company": "Apple",
+      "title": "Senior ML Infrastructure Engineer - VE Algorithms",
+      "type": "Infra/Platform",
+      "location": "San Diego",
+      "location_unverified": false,
+      "posted": "2026-12-03",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697359/senior-ml-infrastructure-engineer-ve-algorithms",
+      "similarity": 77,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
       "id": "snowflake:588be0e2-889d-4324-a72a-48fc0b1d9594",
       "company": "Snowflake",
       "title": "Software Engineer — Engineering Systems, Continuous Integration",
@@ -159,6 +215,20 @@
       "similarity": 76,
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
+    },
+    {
+      "id": "amazon:10617343",
+      "company": "Amazon",
+      "title": "Software Dev Engineer II, Software Development Engineer II, Test Platform, ASBX",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-03",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10617343/software-dev-engineer-ii-software-development-engineer-ii-test-platform-asbx",
+      "similarity": 76,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     },
     {
       "id": "amazon:10617444",
@@ -203,88 +273,18 @@
       "last_seen": "2026-12-01"
     },
     {
-      "id": "nvidia:JR2022783",
-      "company": "Nvidia",
-      "title": "Systems Software Engineer - Infrastructure",
-      "type": "SWE",
-      "location": "US, CA, Santa Clara",
+      "id": "apple:200697725",
+      "company": "Apple",
+      "title": "Web UI Software Engineer",
+      "type": "Frontend",
+      "location": "Cupertino",
       "location_unverified": false,
-      "posted": "2026-11-26",
-      "salary": "$158k–$299k",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Software-Engineer---Infrastructure_JR2022783",
+      "posted": "2026-12-03",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697725/web-ui-software-engineer",
       "similarity": 76,
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27"
-    },
-    {
-      "id": "robinhood:8329091",
-      "company": "Robinhood",
-      "title": "Senior Software Engineer, Developer Infrastructure -I5",
-      "type": "SWE",
-      "location": "Menlo Park, CA",
-      "location_unverified": false,
-      "posted": "2026-12-02",
-      "salary": null,
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
-      "similarity": 76,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02"
-    },
-    {
-      "id": "amazon:10606480",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AWS Analytics Engineering",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10606480/software-development-engineer-aws-analytics-engineering",
-      "similarity": 75,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "amazon:10616189",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Frontier AI - Data Tranformation",
-      "type": "SDE",
-      "location": "Bellevue, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation",
-      "similarity": 75,
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29"
-    },
-    {
-      "id": "amazon:10616563",
-      "company": "Amazon",
-      "title": "Software Dev Engineer II, AWS Organisations",
-      "type": "SDE",
-      "location": "Santa Clara, California, USA",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10616563/software-dev-engineer-ii-aws-organisations",
-      "similarity": 75,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "amazon:10617054",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, ICON",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10617054/software-development-engineer-ii-icon",
-      "similarity": 75,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
     }
   ]
 }
