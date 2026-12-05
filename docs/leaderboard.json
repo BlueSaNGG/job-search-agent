@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-03",
+  "slot": "2026-12-04",
   "window": {
-    "from": "2026-11-27",
-    "to": "2026-12-03"
+    "from": "2026-11-28",
+    "to": "2026-12-04"
   },
-  "generated_at": "2026-12-03T19:15:14-06:00",
+  "generated_at": "2026-12-04T19:16:01-06:00",
   "entries": [
     {
       "id": "amazon:10618517",
@@ -19,6 +19,20 @@
       "similarity": 79,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03"
+    },
+    {
+      "id": "amazon:10621429",
+      "company": "Amazon",
+      "title": "Software Dev Engineer, ASBX - Pipelines",
+      "type": "SDE",
+      "location": "Atlanta, Georgia, USA",
+      "location_unverified": false,
+      "posted": "2026-12-04",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10621429/software-dev-engineer-asbx-pipelines",
+      "similarity": 79,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     },
     {
       "id": "apple:200688111",
@@ -91,20 +105,6 @@
       "last_seen": "2026-11-30"
     },
     {
-      "id": "nvidia:JR2025882",
-      "company": "Nvidia",
-      "title": "Software DevOps Engineer, Networking",
-      "type": "SRE/DevOps",
-      "location": "US, CA, Santa Clara",
-      "location_unverified": false,
-      "posted": "2026-11-26",
-      "salary": "$150k–$345k",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-DevOps-Engineer--Networking_JR2025882",
-      "similarity": 78,
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27"
-    },
-    {
       "id": "amazon:10619577",
       "company": "Amazon",
       "title": "Software Development Engineer, Data Center Builder Tools",
@@ -173,6 +173,20 @@
       "similarity": 77,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03"
+    },
+    {
+      "id": "apple:200697834",
+      "company": "Apple",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "type": "SWE",
+      "location": "Austin",
+      "location_unverified": false,
+      "posted": "2026-12-04",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services",
+      "similarity": 77,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     },
     {
       "id": "snowflake:588be0e2-889d-4324-a72a-48fc0b1d9594",
@@ -271,20 +285,6 @@
       "similarity": 76,
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01"
-    },
-    {
-      "id": "apple:200697725",
-      "company": "Apple",
-      "title": "Web UI Software Engineer",
-      "type": "Frontend",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-03",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200697725/web-ui-software-engineer",
-      "similarity": 76,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03"
     }
   ]
 }
