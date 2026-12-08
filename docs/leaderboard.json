@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-06",
+  "slot": "2026-12-07",
   "window": {
-    "from": "2026-11-30",
-    "to": "2026-12-06"
+    "from": "2026-12-01",
+    "to": "2026-12-07"
   },
-  "generated_at": "2026-12-06T19:17:13-06:00",
+  "generated_at": "2026-12-07T19:14:59-06:00",
   "entries": [
     {
       "id": "amazon:10618517",
@@ -49,34 +49,6 @@
       "last_seen": "2026-12-01"
     },
     {
-      "id": "amazon:10617177",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, AutoSDE",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10617177/software-development-engineer-ii-autosde",
-      "similarity": 78,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "amazon:10617217",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, AutoSDE",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10617217/software-development-engineer-ii-autosde",
-      "similarity": 78,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
       "id": "apple:200689510",
       "company": "Apple",
       "title": "Build and Release Engineer - HSS",
@@ -91,18 +63,18 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "apple:200697132",
+      "id": "apple:200697851",
       "company": "Apple",
-      "title": "Senior Software Development Engineer, Production Engineering - Tech Ops",
-      "type": "SDE",
+      "title": "Senior Software Engineer: Agentic Triage and Tooling",
+      "type": "SWE",
       "location": "Seattle",
       "location_unverified": false,
-      "posted": "2026-11-30",
+      "posted": "2026-12-07",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200697132/senior-software-development-engineer-production-engineering-tech-ops",
+      "url": "https://jobs.apple.com/en-us/details/200697851/senior-software-engineer-agentic-triage-and-tooling",
       "similarity": 78,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "amazon:10619577",
@@ -117,6 +89,20 @@
       "similarity": 77,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03"
+    },
+    {
+      "id": "apple:200690540",
+      "company": "Apple",
+      "title": "Senior Site Reliability Engineer, Apple Data Platform",
+      "type": "SRE/DevOps",
+      "location": "Austin",
+      "location_unverified": false,
+      "posted": "2026-12-07",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200690540/senior-site-reliability-engineer-apple-data-platform",
+      "similarity": 77,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "apple:200695577",
@@ -147,20 +133,6 @@
       "last_seen": "2026-12-01"
     },
     {
-      "id": "apple:200697131",
-      "company": "Apple",
-      "title": "Software Development Engineer in Test - Siri AI Quality Engineering",
-      "type": "QA/SDET",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200697131/software-development-engineer-in-test-siri-ai-quality-engineering",
-      "similarity": 77,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
       "id": "apple:200697359",
       "company": "Apple",
       "title": "Senior ML Infrastructure Engineer - VE Algorithms",
@@ -189,46 +161,18 @@
       "last_seen": "2026-12-04"
     },
     {
-      "id": "snowflake:588be0e2-889d-4324-a72a-48fc0b1d9594",
-      "company": "Snowflake",
-      "title": "Software Engineer — Engineering Systems, Continuous Integration",
-      "type": "SWE",
-      "location": "US-WA-Bellevue",
+      "id": "apple:200698213",
+      "company": "Apple",
+      "title": "Senior Infrastructure & AI Platform Site Reliability Engineer - Services Special Projects",
+      "type": "SRE/DevOps",
+      "location": "Cupertino",
       "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": "$170k–$339k",
-      "url": "https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594",
+      "posted": "2026-12-07",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200698213/senior-infrastructure-ai-platform-site-reliability-engineer-services-special-projects",
       "similarity": 77,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "amazon:10613231",
-      "company": "Amazon",
-      "title": "Software Dev Engineer II, Software Development Engineer II, Test Platform, ASBX",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10613231/software-dev-engineer-ii-software-development-engineer-ii-test-platform-asbx",
-      "similarity": 76,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
-    },
-    {
-      "id": "amazon:10617055",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Enterprise Foundational AI",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-11-30",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10617055/software-development-engineer-enterprise-foundational-ai",
-      "similarity": 76,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "amazon:10617343",
@@ -285,6 +229,62 @@
       "similarity": 76,
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01"
+    },
+    {
+      "id": "apple:200697725",
+      "company": "Apple",
+      "title": "Web UI Software Engineer",
+      "type": "Frontend",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-03",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697725/web-ui-software-engineer",
+      "similarity": 76,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "apple:200697748",
+      "company": "Apple",
+      "title": "Cloud Infrastructure Software Engineer",
+      "type": "Infra/Platform",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-03",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697748/cloud-infrastructure-software-engineer",
+      "similarity": 76,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "apple:200697870",
+      "company": "Apple",
+      "title": "Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure",
+      "type": "SRE/DevOps",
+      "location": "Sunnyvale",
+      "location_unverified": false,
+      "posted": "2026-12-04",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697870/senior-site-reliability-engineer-cloud-platform-ml-infrastructure",
+      "similarity": 76,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
+    {
+      "id": "apple:200697871",
+      "company": "Apple",
+      "title": "Software Quality Engineer - Instructional Products",
+      "type": "QA/SDET",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-04",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200697871/software-quality-engineer-instructional-products",
+      "similarity": 76,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     }
   ]
 }
