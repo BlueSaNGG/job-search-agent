@@ -1,5 +1,5 @@
 {
-  "slot": "2026-12-11",
+  "slot": "2026-12-12",
   "entries": [
     {
       "id": "apple:200698779",
@@ -436,20 +436,6 @@
       "last_seen": "2026-12-09"
     },
     {
-      "id": "salesforce:JR369978",
-      "company": "Salesforce",
-      "title": "Software Engineering PMTS",
-      "type": "SWE",
-      "location": "California - San Francisco",
-      "location_unverified": false,
-      "posted": "2026-12-03",
-      "salary": "$197k–$345k",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR369978",
-      "similarity": 76,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "amazon:10597235",
       "company": "Amazon",
       "title": "Software Development Engineer, AWS Builder Acceleration",
@@ -660,20 +646,6 @@
       "last_seen": "2026-12-07"
     },
     {
-      "id": "apple:200698017",
-      "company": "Apple",
-      "title": "Systems Software Engineer, Vision Products Team",
-      "type": "SWE",
-      "location": "Sunnyvale",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200698017/systems-software-engineer-vision-products-team",
-      "similarity": 75,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "apple:200698668",
       "company": "Apple",
       "title": "Software Engineer, IS&T Ai & Data Platforms",
@@ -770,20 +742,6 @@
       "similarity": 75,
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09"
-    },
-    {
-      "id": "doordash:8448683",
-      "company": "DoorDash",
-      "title": "Software Engineer, Compute",
-      "type": "SWE",
-      "location": "San Francisco, CA; Seattle, WA",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8448683",
-      "similarity": 75,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
     },
     {
       "id": "reddit:8460679",
@@ -924,20 +882,6 @@
       "similarity": 74,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
-    },
-    {
-      "id": "amazon:10617881",
-      "company": "Amazon",
-      "title": "Sr. Software Development Engineer, Leo Production Engineering Platforms",
-      "type": "SDE",
-      "location": "Bellevue, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10617881/sr-software-development-engineer-leo-production-engineering-platforms",
-      "similarity": 74,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
     },
     {
       "id": "amazon:10620625",
@@ -1262,34 +1206,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "salesforce:JR369665",
-      "company": "Salesforce",
-      "title": "Software Engineering PMTS",
-      "type": "SWE",
-      "location": "2 Locations",
-      "location_unverified": true,
-      "posted": "2026-12-05",
-      "salary": "$197k–$345k",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665",
-      "similarity": 74,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
-      "id": "salesforce:JR370010",
-      "company": "Salesforce",
-      "title": "Software Engineering LMTS",
-      "type": "SWE",
-      "location": "2 Locations",
-      "location_unverified": true,
-      "posted": "2026-12-05",
-      "salary": "$173k–$286k",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR370010",
-      "similarity": 74,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "salesforce:JR370329",
       "company": "Salesforce",
       "title": "Software Engineering PMTS",
@@ -1302,20 +1218,6 @@
       "similarity": 74,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
-    },
-    {
-      "id": "salesforce:JR370331",
-      "company": "Salesforce",
-      "title": "Software Engineering MTS",
-      "type": "SWE",
-      "location": "California - San Francisco",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": "$117k–$246k",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
-      "similarity": 74,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
     },
     {
       "id": "salesforce:JR371298",
@@ -1358,20 +1260,6 @@
       "similarity": 74,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
-    },
-    {
-      "id": "adobe:R173872",
-      "company": "Adobe",
-      "title": "Sr. Software Development Engineer",
-      "type": "SDE",
-      "location": "San Jose",
-      "location_unverified": false,
-      "posted": "2026-12-04",
-      "salary": "$142k–$267k",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Sr-Software-Development-Engineer_R173872",
-      "similarity": 73,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
     },
     {
       "id": "amazon:10622038",
@@ -1752,20 +1640,6 @@
       "last_seen": "2026-12-09"
     },
     {
-      "id": "salesforce:JR363437",
-      "company": "Salesforce",
-      "title": "Software Engineering SMTS",
-      "type": "SWE",
-      "location": "2 Locations",
-      "location_unverified": true,
-      "posted": "2026-12-03",
-      "salary": null,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Software-Engineering-SMTS_JR363437",
-      "similarity": 73,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "salesforce:JR365639",
       "company": "Salesforce",
       "title": "Senior Software Engineer, Data Infrastructure",
@@ -1876,20 +1750,6 @@
       "similarity": 72,
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11"
-    },
-    {
-      "id": "amazon:10621617",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency",
-      "type": "SDE",
-      "location": "Sunnyvale, California, USA",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10621617/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency",
-      "similarity": 72,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
     },
     {
       "id": "amazon:10621977",
@@ -2116,6 +1976,20 @@
       "last_seen": "2026-12-11"
     },
     {
+      "id": "amazon:10627458",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
+      "type": "SDE",
+      "location": "Cupertino, California, USA",
+      "location_unverified": false,
+      "posted": "2026-12-12",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference",
+      "similarity": 72,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12"
+    },
+    {
       "id": "apple:200671798",
       "company": "Apple",
       "title": "Sr. Video Software Engineer, Camera & Photos",
@@ -2184,20 +2058,6 @@
       "similarity": 72,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
-    },
-    {
-      "id": "intel:JR0289339",
-      "company": "Intel",
-      "title": "System Debug Software Engineer",
-      "type": "SWE",
-      "location": "PRC, Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": null,
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/System-Debug-Software-Engineer_JR0289339",
-      "similarity": 72,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
     },
     {
       "id": "lyft:8979067002",
@@ -2312,20 +2172,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "adobe:R173802",
-      "company": "Adobe",
-      "title": "Senior Engineer, Backend & AI Systems",
-      "type": "Backend",
-      "location": "4 Locations",
-      "location_unverified": true,
-      "posted": "2026-12-03",
-      "salary": "$142k–$267k",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Senior-Engineer--Backend---AI-Systems_R173802-1",
-      "similarity": 71,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "amazon:10612220",
       "company": "Amazon",
       "title": "Senior Software Development Engineer, Ads Agent Identity and Authorization Infrastructure",
@@ -2338,20 +2184,6 @@
       "similarity": 71,
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11"
-    },
-    {
-      "id": "amazon:10621603",
-      "company": "Amazon",
-      "title": "Sr. Software Development Engineer, Amazon Leo Government, ALG Software",
-      "type": "SDE",
-      "location": "Redmond, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10621603/sr-software-development-engineer-amazon-leo-government-alg-software",
-      "similarity": 71,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
     },
     {
       "id": "amazon:10621966",
@@ -2564,20 +2396,6 @@
       "last_seen": "2026-12-11"
     },
     {
-      "id": "apple:200697971",
-      "company": "Apple",
-      "title": "Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity",
-      "type": "SWE",
-      "location": "San Diego",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200697971/software-engineer-applied-ml-connected-experiences-sensing-connectivity",
-      "similarity": 71,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "apple:200698188",
       "company": "Apple",
       "title": "Senior Software Engineer, Apple Ads",
@@ -2604,20 +2422,6 @@
       "similarity": 71,
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09"
-    },
-    {
-      "id": "intel:JR0289349",
-      "company": "Intel",
-      "title": "Audio System Software Engineer",
-      "type": "SWE",
-      "location": "PRC, Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-05",
-      "salary": null,
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Audio-System-Software-Engineer_JR0289349",
-      "similarity": 71,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05"
     },
     {
       "id": "perplexity:aafb1cde-3545-4c6f-ac57-6a8d462199c3",
