@@ -1,5 +1,5 @@
 {
-  "slot": "2026-12-12",
+  "slot": "2026-12-13",
   "entries": [
     {
       "id": "apple:200698779",
@@ -464,48 +464,6 @@
       "last_seen": "2026-12-07"
     },
     {
-      "id": "amazon:10620681",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Leo Production Engineering Platforms",
-      "type": "SDE",
-      "location": "Bellevue, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-06",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10620681/software-development-engineer-ii-leo-production-engineering-platforms",
-      "similarity": 75,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "id": "amazon:10620682",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Leo Production Engineering Platfroms",
-      "type": "SDE",
-      "location": "Bellevue, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-06",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10620682/software-development-engineer-leo-production-engineering-platfroms",
-      "similarity": 75,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "id": "amazon:10620685",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Leo Production Engineering Platfroms",
-      "type": "SDE",
-      "location": "Bellevue, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-06",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10620685/software-development-engineer-leo-production-engineering-platfroms",
-      "similarity": 75,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06"
-    },
-    {
       "id": "amazon:10621988",
       "company": "Amazon",
       "title": "Software Dev Engineer II - AMZ26548.3",
@@ -898,34 +856,6 @@
       "last_seen": "2026-12-07"
     },
     {
-      "id": "amazon:10620683",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Leo Manufacturing Software Systems",
-      "type": "SDE",
-      "location": "Bellevue, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-06",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10620683/software-development-engineer-leo-manufacturing-software-systems",
-      "similarity": 74,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06"
-    },
-    {
-      "id": "amazon:10620684",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Leo Production Engineering Platform",
-      "type": "SDE",
-      "location": "Bellevue, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-06",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10620684/software-development-engineer-ii-leo-production-engineering-platform",
-      "similarity": 74,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06"
-    },
-    {
       "id": "amazon:10620933",
       "company": "Amazon",
       "title": "Software Dev Engineer II - AMZ26511.3",
@@ -1148,20 +1078,6 @@
       "similarity": 74,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
-    },
-    {
-      "id": "microsoft:1970393556972090",
-      "company": "Microsoft",
-      "title": "Software Engineer II",
-      "type": "SWE",
-      "location": "Redmond, WA, US",
-      "location_unverified": false,
-      "posted": "2026-12-03",
-      "salary": "$102k–$219k",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556972090",
-      "similarity": 74,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06"
     },
     {
       "id": "microsoft:1970393557075120",
@@ -1554,20 +1470,6 @@
       "similarity": 73,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
-    },
-    {
-      "id": "microsoft:1970393557076338",
-      "company": "Microsoft",
-      "title": "Software Engineer II- Copilot, Agents and Platforms",
-      "type": "SWE",
-      "location": "Redmond, WA, US; New York, NY, US; Mountain View, CA, US",
-      "location_unverified": false,
-      "posted": "2026-12-04",
-      "salary": "$102k–$219k",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557076338",
-      "similarity": 73,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06"
     },
     {
       "id": "microsoft:1970393557076353",
@@ -2424,6 +2326,20 @@
       "last_seen": "2026-12-09"
     },
     {
+      "id": "perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+      "company": "Perplexity",
+      "title": "Member of Technical Staff (Application Security Engineer)",
+      "type": "SWE",
+      "location": "San Francisco",
+      "location_unverified": false,
+      "posted": "2026-12-13",
+      "salary": "$220k–$405k",
+      "url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+      "similarity": 71,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
+    },
+    {
       "id": "perplexity:aafb1cde-3545-4c6f-ac57-6a8d462199c3",
       "company": "Perplexity",
       "title": "Member of Technical Staff (Software Engineer, Voice Products)",
@@ -2786,6 +2702,20 @@
       "similarity": 69,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10"
+    },
+    {
+      "id": "microsoft:1970393556639567",
+      "company": "Microsoft",
+      "title": "Senior Software Engineer",
+      "type": "SWE",
+      "location": "Redmond, WA, US",
+      "location_unverified": false,
+      "posted": "2026-12-11",
+      "salary": "$120k–$261k",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556639567",
+      "similarity": 69,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
     },
     {
       "id": "netflix:790319953523",
