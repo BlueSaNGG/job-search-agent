@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-13",
+  "slot": "2026-12-14",
   "window": {
-    "from": "2026-12-07",
-    "to": "2026-12-13"
+    "from": "2026-12-08",
+    "to": "2026-12-14"
   },
-  "generated_at": "2026-12-13T19:12:51-06:00",
+  "generated_at": "2026-12-14T19:12:51-06:00",
   "entries": [
     {
       "id": "apple:200698779",
@@ -91,20 +91,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "apple:200697851",
-      "company": "Apple",
-      "title": "Senior Software Engineer: Agentic Triage and Tooling",
-      "type": "SWE",
-      "location": "Seattle",
-      "location_unverified": false,
-      "posted": "2026-12-07",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200697851/senior-software-engineer-agentic-triage-and-tooling",
-      "similarity": 78,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
       "id": "apple:200698665",
       "company": "Apple",
       "title": "DevOps Engineer",
@@ -189,20 +175,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "apple:200690540",
-      "company": "Apple",
-      "title": "Senior Site Reliability Engineer, Apple Data Platform",
-      "type": "SRE/DevOps",
-      "location": "Austin",
-      "location_unverified": false,
-      "posted": "2026-12-07",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200690540/senior-site-reliability-engineer-apple-data-platform",
-      "similarity": 77,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
       "id": "apple:200697800",
       "company": "Apple",
       "title": "Software Development Engineer – Apps, Enterprise Technology Services",
@@ -215,20 +187,6 @@
       "similarity": 77,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
-    },
-    {
-      "id": "apple:200698213",
-      "company": "Apple",
-      "title": "Senior Infrastructure & AI Platform Site Reliability Engineer - Services Special Projects",
-      "type": "SRE/DevOps",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-07",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200698213/senior-infrastructure-ai-platform-site-reliability-engineer-services-special-projects",
-      "similarity": 77,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
     },
     {
       "id": "apple:200699096",
@@ -285,6 +243,48 @@
       "similarity": 76,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10"
+    },
+    {
+      "id": "amazon:10625825",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Data Nexus",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-10",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10625825/software-development-engineer-ii-data-nexus",
+      "similarity": 76,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "amazon:10625830",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Data Nexus",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-10",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10625830/software-development-engineer-ii-data-nexus",
+      "similarity": 76,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "amazon:10627014",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Amazon Flex, Last Mile - UTX",
+      "type": "SDE",
+      "location": "Austin, Texas, USA",
+      "location_unverified": false,
+      "posted": "2026-12-11",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10627014/software-development-engineer-ii-amazon-flex-last-mile-utx",
+      "similarity": 76,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     }
   ]
 }
