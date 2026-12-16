@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-14",
+  "slot": "2026-12-15",
   "window": {
-    "from": "2026-12-08",
-    "to": "2026-12-14"
+    "from": "2026-12-09",
+    "to": "2026-12-15"
   },
-  "generated_at": "2026-12-14T19:12:51-06:00",
+  "generated_at": "2026-12-15T19:11:04-06:00",
   "entries": [
     {
       "id": "apple:200698779",
@@ -35,20 +35,6 @@
       "last_seen": "2026-12-11"
     },
     {
-      "id": "amazon:10623430",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Devices & Services Energy",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-08",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10623430/software-development-engineer-ii-devices-services-energy",
-      "similarity": 78,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
-    },
-    {
       "id": "apple:200680950",
       "company": "Apple",
       "title": "Full Stack Engineer, Graphics, Games, and ML",
@@ -75,20 +61,6 @@
       "similarity": 78,
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09"
-    },
-    {
-      "id": "apple:200697776",
-      "company": "Apple",
-      "title": "Software Development Engineer - Frameworks & AI/ML, Wireless Technologies & Ecosystems",
-      "type": "SDE",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-08",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200697776/software-development-engineer-frameworks-ai-ml-wireless-technologies-ecosystems",
-      "similarity": 78,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
     },
     {
       "id": "apple:200698665",
@@ -161,32 +133,32 @@
       "last_seen": "2026-12-10"
     },
     {
-      "id": "apple:200680196",
-      "company": "Apple",
-      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
-      "type": "SWE",
-      "location": "Cupertino",
+      "id": "amazon:10629034",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Data Nexus",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
       "location_unverified": false,
-      "posted": "2026-12-08",
+      "posted": "2026-12-15",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200680196/software-engineer-framework-solutions-ai-data-platforms-aidp",
+      "url": "https://www.amazon.jobs/en/jobs/10629034/software-development-engineer-ii-data-nexus",
       "similarity": 77,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
-      "id": "apple:200697800",
-      "company": "Apple",
-      "title": "Software Development Engineer – Apps, Enterprise Technology Services",
+      "id": "amazon:10630065",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Data Nexus",
       "type": "SDE",
-      "location": "Sunnyvale",
+      "location": "Seattle, Washington, USA",
       "location_unverified": false,
-      "posted": "2026-12-08",
+      "posted": "2026-12-15",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200697800/software-development-engineer-apps-enterprise-technology-services",
+      "url": "https://www.amazon.jobs/en/jobs/10630065/software-development-engineer-ii-data-nexus",
       "similarity": 77,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08"
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15"
     },
     {
       "id": "apple:200699096",
@@ -285,6 +257,34 @@
       "similarity": 76,
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11"
+    },
+    {
+      "id": "apple:200691280",
+      "company": "Apple",
+      "title": "Software Engineer - Storage Substrate",
+      "type": "SWE",
+      "location": "San Francisco",
+      "location_unverified": false,
+      "posted": "2026-12-11",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200691280/software-engineer-storage-substrate",
+      "similarity": 76,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "id": "apple:200698588",
+      "company": "Apple",
+      "title": "Embedded Software Engineer - Thermal Management",
+      "type": "SWE",
+      "location": "San Diego",
+      "location_unverified": false,
+      "posted": "2026-12-09",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200698588/embedded-software-engineer-thermal-management",
+      "similarity": 76,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
     }
   ]
 }
