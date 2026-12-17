@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-15",
+  "slot": "2026-12-16",
   "window": {
-    "from": "2026-12-09",
-    "to": "2026-12-15"
+    "from": "2026-12-10",
+    "to": "2026-12-16"
   },
-  "generated_at": "2026-12-15T19:11:04-06:00",
+  "generated_at": "2026-12-16T19:18:14-06:00",
   "entries": [
     {
       "id": "apple:200698779",
@@ -35,6 +35,20 @@
       "last_seen": "2026-12-11"
     },
     {
+      "id": "airbnb:8496968",
+      "company": "Airbnb",
+      "title": "Senior Software Engineer, Dev Tools",
+      "type": "SWE",
+      "location": "San Francisco, CA",
+      "location_unverified": false,
+      "posted": "2026-12-16",
+      "salary": null,
+      "url": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968",
+      "similarity": 78,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16"
+    },
+    {
       "id": "apple:200680950",
       "company": "Apple",
       "title": "Full Stack Engineer, Graphics, Games, and ML",
@@ -47,20 +61,6 @@
       "similarity": 78,
       "first_seen": "2026-12-10",
       "last_seen": "2026-12-10"
-    },
-    {
-      "id": "apple:200688638",
-      "company": "Apple",
-      "title": "Software Development Engineer - Test",
-      "type": "SDE",
-      "location": "Sunnyvale",
-      "location_unverified": false,
-      "posted": "2026-12-09",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200688638/software-development-engineer-test",
-      "similarity": 78,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09"
     },
     {
       "id": "apple:200698665",
@@ -175,20 +175,6 @@
       "last_seen": "2026-12-10"
     },
     {
-      "id": "coinbase:8460910",
-      "company": "Coinbase",
-      "title": "Site Reliability Engineer",
-      "type": "SRE/DevOps",
-      "location": "Remote - USA",
-      "location_unverified": false,
-      "posted": "2026-12-09",
-      "salary": null,
-      "url": "https://www.coinbase.com/careers/positions/8460910?gh_jid=8460910",
-      "similarity": 77,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09"
-    },
-    {
       "id": "amazon:10625233",
       "company": "Amazon",
       "title": "Software Dev Engineer III, AWS CX - Cloudscape",
@@ -273,18 +259,32 @@
       "last_seen": "2026-12-11"
     },
     {
-      "id": "apple:200698588",
+      "id": "apple:200698625",
       "company": "Apple",
-      "title": "Embedded Software Engineer - Thermal Management",
-      "type": "SWE",
-      "location": "San Diego",
+      "title": "Software Developer Platform SRE",
+      "type": "SRE/DevOps",
+      "location": "Seattle",
       "location_unverified": false,
-      "posted": "2026-12-09",
+      "posted": "2026-12-11",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200698588/embedded-software-engineer-thermal-management",
+      "url": "https://jobs.apple.com/en-us/details/200698625/software-developer-platform-sre",
       "similarity": 76,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09"
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
+    },
+    {
+      "id": "apple:200698670",
+      "company": "Apple",
+      "title": "Software Engineer, IS&T Ai & Data Platforms",
+      "type": "SWE",
+      "location": "Shanghai",
+      "location_unverified": false,
+      "posted": "2026-12-10",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200698670/software-engineer-is-t-ai-data-platforms",
+      "similarity": 76,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10"
     }
   ]
 }
