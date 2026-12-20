@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-18",
+  "slot": "2026-12-19",
   "window": {
-    "from": "2026-12-12",
-    "to": "2026-12-18"
+    "from": "2026-12-13",
+    "to": "2026-12-19"
   },
-  "generated_at": "2026-12-18T19:23:41-06:00",
+  "generated_at": "2026-12-19T19:23:31-06:00",
   "entries": [
     {
       "id": "apple:200701906",
@@ -19,6 +19,20 @@
       "similarity": 82,
       "first_seen": "2026-12-18",
       "last_seen": "2026-12-18"
+    },
+    {
+      "id": "apple:200699654",
+      "company": "Apple",
+      "title": "macOS/iOS Software Engineer, Sensing Software",
+      "type": "SWE",
+      "location": "Sunnyvale",
+      "location_unverified": false,
+      "posted": "2026-12-19",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200699654/macos-ios-software-engineer-sensing-software",
+      "similarity": 79,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "id": "airbnb:8496968",
@@ -91,6 +105,20 @@
       "last_seen": "2026-12-17"
     },
     {
+      "id": "apple:200701727",
+      "company": "Apple",
+      "title": "Software Development Engineer - iOS for Keyboard",
+      "type": "SDE",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-19",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200701727/software-development-engineer-ios-for-keyboard",
+      "similarity": 77,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
       "id": "salesforce:JR363304",
       "company": "Salesforce",
       "title": "Software Engineering SMTS – Site Reliability Engineering (Data Infrastructure)",
@@ -117,6 +145,34 @@
       "similarity": 76,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17"
+    },
+    {
+      "id": "amazon:10633914",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-19",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi",
+      "similarity": 76,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "id": "amazon:10633915",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AmazonAPI",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-19",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10633915/software-development-engineer-amazonapi",
+      "similarity": 76,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     {
       "id": "apple:200681913",
@@ -226,62 +282,6 @@
       "posted": "2026-12-18",
       "salary": null,
       "url": "https://jobs.apple.com/en-us/details/200700031/software-engineer-data-solutions-is-t-ai-data-platforms",
-      "similarity": 76,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "id": "apple:200700032",
-      "company": "Apple",
-      "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
-      "type": "SWE",
-      "location": "Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-18",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200700032/software-engineer-data-solutions-is-t-ai-data-platforms",
-      "similarity": 76,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "id": "apple:200700034",
-      "company": "Apple",
-      "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
-      "type": "SWE",
-      "location": "Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-18",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200700034/software-engineer-data-solutions-is-t-ai-data-platforms",
-      "similarity": 76,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "id": "apple:200700037",
-      "company": "Apple",
-      "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
-      "type": "SWE",
-      "location": "Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-18",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200700037/software-engineer-data-solutions-is-t-ai-data-platforms",
-      "similarity": 76,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "id": "apple:200700039",
-      "company": "Apple",
-      "title": "Software Engineer (Data Solutions), IS&T Ai & Data Platforms",
-      "type": "SWE",
-      "location": "Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-18",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200700039/software-engineer-data-solutions-is-t-ai-data-platforms",
       "similarity": 76,
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17"
