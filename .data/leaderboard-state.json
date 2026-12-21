@@ -1,5 +1,5 @@
 {
-  "slot": "2026-12-19",
+  "slot": "2026-12-20",
   "entries": [
     {
       "id": "apple:200701906",
@@ -2718,20 +2718,6 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee",
-      "company": "Perplexity",
-      "title": "Member of Technical Staff (Application Security Engineer)",
-      "type": "SWE",
-      "location": "San Francisco",
-      "location_unverified": false,
-      "posted": "2026-12-13",
-      "salary": "$220k–$405k",
-      "url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee",
-      "similarity": 71,
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13"
-    },
-    {
       "id": "reddit:8263445",
       "company": "Reddit",
       "title": "Backend Engineer III, User Safety",
@@ -3136,20 +3122,6 @@
       "similarity": 69,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14"
-    },
-    {
-      "id": "microsoft:1970393556639567",
-      "company": "Microsoft",
-      "title": "Senior Software Engineer",
-      "type": "SWE",
-      "location": "Redmond, WA, US",
-      "location_unverified": false,
-      "posted": "2026-12-11",
-      "salary": "$120k–$261k",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556639567",
-      "similarity": 69,
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13"
     },
     {
       "id": "microsoft:1970393557056068",
