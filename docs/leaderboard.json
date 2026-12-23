@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-21",
+  "slot": "2026-12-22",
   "window": {
-    "from": "2026-12-15",
-    "to": "2026-12-21"
+    "from": "2026-12-16",
+    "to": "2026-12-22"
   },
-  "generated_at": "2026-12-21T19:19:21-06:00",
+  "generated_at": "2026-12-22T19:13:20-06:00",
   "entries": [
     {
       "id": "apple:200701906",
@@ -77,32 +77,32 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "amazon:10629034",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Data Nexus",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
+      "id": "apple:200702583",
+      "company": "Apple",
+      "title": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
+      "type": "QA/SDET",
+      "location": "San Diego",
       "location_unverified": false,
-      "posted": "2026-12-15",
+      "posted": "2026-12-22",
       "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10629034/software-development-engineer-ii-data-nexus",
-      "similarity": 77,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "url": "https://jobs.apple.com/en-us/details/200702583/job-title-software-development-engineer-in-test-charging-inductive-power",
+      "similarity": 78,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     {
-      "id": "amazon:10630065",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Data Nexus",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
+      "id": "apple:200700248",
+      "company": "Apple",
+      "title": " Software Development Engineer in Test - Energy Technologies",
+      "type": "QA/SDET",
+      "location": "Cupertino",
       "location_unverified": false,
-      "posted": "2026-12-15",
+      "posted": "2026-12-22",
       "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10630065/software-development-engineer-ii-data-nexus",
+      "url": "https://jobs.apple.com/en-us/details/200700248/software-development-engineer-in-test-energy-technologies",
       "similarity": 77,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     {
       "id": "apple:200701019",
@@ -131,6 +131,20 @@
       "similarity": 77,
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
+    },
+    {
+      "id": "apple:200702418",
+      "company": "Apple",
+      "title": "Compute Runtime Software Engineer",
+      "type": "SWE",
+      "location": "Seattle",
+      "location_unverified": false,
+      "posted": "2026-12-22",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200702418/compute-runtime-software-engineer",
+      "similarity": 77,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     {
       "id": "salesforce:JR363304",
@@ -259,32 +273,18 @@
       "last_seen": "2026-12-16"
     },
     {
-      "id": "apple:200699875",
+      "id": "apple:200700004",
       "company": "Apple",
-      "title": "Software Development Engineer in Test",
-      "type": "QA/SDET",
-      "location": "San Diego",
+      "title": "Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure",
+      "type": "SRE/DevOps",
+      "location": "Sunnyvale",
       "location_unverified": false,
-      "posted": "2026-12-15",
+      "posted": "2026-12-22",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699875/software-development-engineer-in-test",
+      "url": "https://jobs.apple.com/en-us/details/200700004/senior-site-reliability-engineer-cloud-platform-ml-infrastructure",
       "similarity": 76,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
-    },
-    {
-      "id": "apple:200699891",
-      "company": "Apple",
-      "title": "Software Engineer, cloudOS Services",
-      "type": "SWE",
-      "location": "Seattle",
-      "location_unverified": false,
-      "posted": "2026-12-15",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699891/software-engineer-cloudos-services",
-      "similarity": 76,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15"
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     }
   ]
 }
