@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-22",
+  "slot": "2026-12-23",
   "window": {
-    "from": "2026-12-16",
-    "to": "2026-12-22"
+    "from": "2026-12-17",
+    "to": "2026-12-23"
   },
-  "generated_at": "2026-12-22T19:13:20-06:00",
+  "generated_at": "2026-12-23T19:18:11-06:00",
   "entries": [
     {
       "id": "apple:200701906",
@@ -47,20 +47,6 @@
       "similarity": 79,
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19"
-    },
-    {
-      "id": "airbnb:8496968",
-      "company": "Airbnb",
-      "title": "Senior Software Engineer, Dev Tools",
-      "type": "SWE",
-      "location": "San Francisco, CA",
-      "location_unverified": false,
-      "posted": "2026-12-16",
-      "salary": null,
-      "url": "https://careers.airbnb.com/positions/8496968?gh_jid=8496968",
-      "similarity": 78,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
     },
     {
       "id": "amazon:10632514",
@@ -145,6 +131,20 @@
       "similarity": 77,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
+    },
+    {
+      "id": "apple:200702834",
+      "company": "Apple",
+      "title": "Software Development Engineer - Wireless Technologies & Ecosystems",
+      "type": "SDE",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-23",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200702834/software-development-engineer-wireless-technologies-ecosystems",
+      "similarity": 77,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
     },
     {
       "id": "salesforce:JR363304",
@@ -259,18 +259,18 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "apple:200699862",
+      "id": "apple:200698978",
       "company": "Apple",
-      "title": "SDET Wi-Fi Engineering - Wireless Technologies & Ecosystems",
-      "type": "QA/SDET",
-      "location": "Cupertino",
+      "title": "Security Site Reliability Engineer - ASE Security",
+      "type": "SRE/DevOps",
+      "location": "Shanghai",
       "location_unverified": false,
-      "posted": "2026-12-16",
+      "posted": "2026-12-23",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699862/sdet-wi-fi-engineering-wireless-technologies-ecosystems",
+      "url": "https://jobs.apple.com/en-us/details/200698978/security-site-reliability-engineer-ase-security",
       "similarity": 76,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16"
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
     },
     {
       "id": "apple:200700004",
