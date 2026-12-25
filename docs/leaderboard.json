@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-23",
+  "slot": "2026-12-24",
   "window": {
-    "from": "2026-12-17",
-    "to": "2026-12-23"
+    "from": "2026-12-18",
+    "to": "2026-12-24"
   },
-  "generated_at": "2026-12-23T19:18:11-06:00",
+  "generated_at": "2026-12-24T19:12:43-06:00",
   "entries": [
     {
       "id": "apple:200701906",
@@ -49,20 +49,6 @@
       "last_seen": "2026-12-19"
     },
     {
-      "id": "amazon:10632514",
-      "company": "Amazon",
-      "title": "Virtual Platform Software Engineer, Annapurna Labs Machine Learning Accelerators, AWS",
-      "type": "Infra/Platform",
-      "location": "Cupertino, California, USA",
-      "location_unverified": false,
-      "posted": "2026-12-17",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10632514/virtual-platform-software-engineer-annapurna-labs-machine-learning-accelerators-aws",
-      "similarity": 78,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
       "id": "apple:200702583",
       "company": "Apple",
       "title": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
@@ -89,20 +75,6 @@
       "similarity": 77,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
-    },
-    {
-      "id": "apple:200701019",
-      "company": "Apple",
-      "title": "Senior Site Reliability Engineer",
-      "type": "SRE/DevOps",
-      "location": "Seattle",
-      "location_unverified": false,
-      "posted": "2026-12-17",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701019/senior-site-reliability-engineer",
-      "similarity": 77,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
     },
     {
       "id": "apple:200701727",
@@ -145,34 +117,6 @@
       "similarity": 77,
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23"
-    },
-    {
-      "id": "salesforce:JR363304",
-      "company": "Salesforce",
-      "title": "Software Engineering SMTS – Site Reliability Engineering (Data Infrastructure)",
-      "type": "SRE/DevOps",
-      "location": "California - San Francisco",
-      "location_unverified": false,
-      "posted": "2026-12-18",
-      "salary": "$149k–$246k",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR363304-1",
-      "similarity": 77,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
-      "id": "amazon:10630351",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, Auth Platform",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-17",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10630351/software-development-engineer-ii-auth-platform",
-      "similarity": 76,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
     },
     {
       "id": "amazon:10633914",
@@ -245,20 +189,6 @@
       "last_seen": "2026-12-18"
     },
     {
-      "id": "apple:200698326",
-      "company": "Apple",
-      "title": "Localization Software Engineer",
-      "type": "SWE",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-17",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200698326/localization-software-engineer",
-      "similarity": 76,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
-    },
-    {
       "id": "apple:200698978",
       "company": "Apple",
       "title": "Security Site Reliability Engineer - ASE Security",
@@ -282,6 +212,76 @@
       "posted": "2026-12-22",
       "salary": null,
       "url": "https://jobs.apple.com/en-us/details/200700004/senior-site-reliability-engineer-cloud-platform-ml-infrastructure",
+      "similarity": 76,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "apple:200700715",
+      "company": "Apple",
+      "title": "Software Engineer - ETL Platform, IS&T Ai & Data Platforms",
+      "type": "SWE",
+      "location": "Shanghai",
+      "location_unverified": false,
+      "posted": "2026-12-22",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200700715/software-engineer-etl-platform-is-t-ai-data-platforms",
+      "similarity": 76,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "apple:200701823",
+      "company": "Apple",
+      "title": "Sr. Software Engineer, Shared Frameworks - Creator Studio",
+      "type": "SWE",
+      "location": "San Diego",
+      "location_unverified": false,
+      "posted": "2026-12-19",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200701823/sr-software-engineer-shared-frameworks-creator-studio",
+      "similarity": 76,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
+    {
+      "id": "apple:200701849",
+      "company": "Apple",
+      "title": "Sr Software Engineer (Security) - AI & Data Platforms (AiDP)",
+      "type": "SWE",
+      "location": "Austin",
+      "location_unverified": false,
+      "posted": "2026-12-22",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200701849/sr-software-engineer-security-ai-data-platforms-aidp",
+      "similarity": 76,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "apple:200701920",
+      "company": "Apple",
+      "title": "Senior Software Engineer, ACDI",
+      "type": "SWE",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-19",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200701920/senior-software-engineer-acdi",
+      "similarity": 76,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    {
+      "id": "apple:200702578",
+      "company": "Apple",
+      "title": "Software Development Engineer in Test",
+      "type": "QA/SDET",
+      "location": "Cupertino",
+      "location_unverified": false,
+      "posted": "2026-12-22",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200702578/software-development-engineer-in-test",
       "similarity": 76,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
