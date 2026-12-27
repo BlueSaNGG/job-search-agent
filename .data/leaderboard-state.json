@@ -1,5 +1,5 @@
 {
-  "slot": "2026-12-25",
+  "slot": "2026-12-26",
   "entries": [
     {
       "id": "apple:200679060",
@@ -14,20 +14,6 @@
       "similarity": 79,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "apple:200699654",
-      "company": "Apple",
-      "title": "macOS/iOS Software Engineer, Sensing Software",
-      "type": "SWE",
-      "location": "Sunnyvale",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699654/macos-ios-software-engineer-sensing-software",
-      "similarity": 79,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     },
     {
       "id": "apple:200702583",
@@ -58,20 +44,6 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "apple:200701727",
-      "company": "Apple",
-      "title": "Software Development Engineer - iOS for Keyboard",
-      "type": "SDE",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701727/software-development-engineer-ios-for-keyboard",
-      "similarity": 77,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
       "id": "apple:200702418",
       "company": "Apple",
       "title": "Compute Runtime Software Engineer",
@@ -98,34 +70,6 @@
       "similarity": 77,
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23"
-    },
-    {
-      "id": "amazon:10633914",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi",
-      "similarity": 76,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "id": "amazon:10633915",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633915/software-development-engineer-amazonapi",
-      "similarity": 76,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     },
     {
       "id": "apple:200684394",
@@ -198,20 +142,6 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "apple:200701920",
-      "company": "Apple",
-      "title": "Senior Software Engineer, ACDI",
-      "type": "SWE",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701920/senior-software-engineer-acdi",
-      "similarity": 76,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
       "id": "apple:200702578",
       "company": "Apple",
       "title": "Software Development Engineer in Test",
@@ -238,62 +168,6 @@
       "similarity": 76,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
-    },
-    {
-      "id": "amazon:10633909",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure",
-      "similarity": 75,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "id": "amazon:10633910",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633910/software-development-engineer-amazonapi-infrastructure",
-      "similarity": 75,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "id": "amazon:10633911",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633911/software-development-engineer-amazonapi-infrastructure",
-      "similarity": 75,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "id": "amazon:10633912",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633912/software-development-engineer-amazonapi-infrastructure",
-      "similarity": 75,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     },
     {
       "id": "amazon:10636899",
@@ -336,20 +210,6 @@
       "similarity": 75,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "apple:200701810",
-      "company": "Apple",
-      "title": "Senior UI Software Engineer, Photos Workflows",
-      "type": "Frontend",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701810/senior-ui-software-engineer-photos-workflows",
-      "similarity": 75,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     },
     {
       "id": "apple:200702260",
@@ -534,20 +394,6 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "apple:200701872",
-      "company": "Apple",
-      "title": "Embedded Software Engineer - Firmware",
-      "type": "SWE",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701872/embedded-software-engineer-firmware",
-      "similarity": 74,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
       "id": "apple:200702797",
       "company": "Apple",
       "title": "Software Engineer, Commerce Engineering",
@@ -702,34 +548,6 @@
       "last_seen": "2026-12-24"
     },
     {
-      "id": "apple:200701763",
-      "company": "Apple",
-      "title": "iOS & macOS Software Engineer, Screen Time",
-      "type": "SWE",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701763/ios-macos-software-engineer-screen-time",
-      "similarity": 73,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "id": "workday:JR-0109507",
-      "company": "Workday",
-      "title": "Software Engineer/Senior Software Engineer - AI Platform (Agent Cell)",
-      "type": "SWE",
-      "location": "4 Locations",
-      "location_unverified": true,
-      "posted": "2026-12-17",
-      "salary": "$148k–$264k",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Software-Engineer-Senior-Software-Engineer---AI-Platform--Agent-Runtime-_JR-0109507",
-      "similarity": 73,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
       "id": "amazon:10633875",
       "company": "Amazon",
       "title": "Sr Software Development Engineer, Network Capacity - Bandwidth Assurance",
@@ -856,20 +674,6 @@
       "last_seen": "2026-12-23"
     },
     {
-      "id": "microsoft:1970393557139748",
-      "company": "Microsoft",
-      "title": "Senior Software Engineer",
-      "type": "SWE",
-      "location": "Redmond, WA, US",
-      "location_unverified": false,
-      "posted": "2026-12-18",
-      "salary": "$120k–$261k",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139748",
-      "similarity": 72,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
       "id": "robinhood:8507819",
       "company": "Robinhood",
       "title": "Senior Software Engineer, Agentic Apps",
@@ -896,20 +700,6 @@
       "similarity": 72,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "workday:JR-0111958",
-      "company": "Workday",
-      "title": "Software Development Engineer",
-      "type": "SDE",
-      "location": "USA, CO, Boulder",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": "$124k–$222k",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Software-Development-Engineer_JR-0111958",
-      "similarity": 72,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     },
     {
       "id": "amazon:10631667",
@@ -1010,20 +800,6 @@
       "last_seen": "2026-12-21"
     },
     {
-      "id": "workday:JR-0112130",
-      "company": "Workday",
-      "title": "Senior Site Reliability Software Development Engineer",
-      "type": "SDE",
-      "location": "2 Locations",
-      "location_unverified": true,
-      "posted": "2026-12-18",
-      "salary": null,
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Denmark-Copenhagen/Senior-Site-Reliability-Software-Development-Engineer_JR-0112130",
-      "similarity": 71,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
       "id": "amazon:10634061",
       "company": "Amazon",
       "title": "Software Development Engineer, Server Platform Software, Trainium Systems",
@@ -1092,20 +868,6 @@
       "similarity": 70,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "workday:JR-0109720",
-      "company": "Workday",
-      "title": "Senior Full Stack Engineer - Agent Platform",
-      "type": "Full-stack",
-      "location": "3 Locations",
-      "location_unverified": true,
-      "posted": "2026-12-18",
-      "salary": "$148k–$264k",
-      "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Principal-Full-Stack-Engineer---Agent-Platform_JR-0109720-1",
-      "similarity": 70,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     },
     {
       "id": "amazon:10630224",
@@ -1204,20 +966,6 @@
       "similarity": 61,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "asml:J-00360188",
-      "company": "ASML",
-      "title": "Senior Software Test Engineer",
-      "type": "QA/SDET",
-      "location": "San Diego, CA, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/San-Diego-CA-USA/Senior-Software-Test-Engineer_J-00360188-1",
-      "similarity": 60,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     }
   ]
 }

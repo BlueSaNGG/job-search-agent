@@ -1,10 +1,10 @@
 {
-  "slot": "2026-12-25",
+  "slot": "2026-12-26",
   "window": {
-    "from": "2026-12-19",
-    "to": "2026-12-25"
+    "from": "2026-12-20",
+    "to": "2026-12-26"
   },
-  "generated_at": "2026-12-25T19:18:00-06:00",
+  "generated_at": "2026-12-26T19:13:56-06:00",
   "entries": [
     {
       "id": "apple:200679060",
@@ -19,20 +19,6 @@
       "similarity": 79,
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "apple:200699654",
-      "company": "Apple",
-      "title": "macOS/iOS Software Engineer, Sensing Software",
-      "type": "SWE",
-      "location": "Sunnyvale",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699654/macos-ios-software-engineer-sensing-software",
-      "similarity": 79,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     },
     {
       "id": "apple:200702583",
@@ -63,20 +49,6 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "apple:200701727",
-      "company": "Apple",
-      "title": "Software Development Engineer - iOS for Keyboard",
-      "type": "SDE",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701727/software-development-engineer-ios-for-keyboard",
-      "similarity": 77,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
       "id": "apple:200702418",
       "company": "Apple",
       "title": "Compute Runtime Software Engineer",
@@ -103,34 +75,6 @@
       "similarity": 77,
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23"
-    },
-    {
-      "id": "amazon:10633914",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi",
-      "similarity": 76,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
-      "id": "amazon:10633915",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633915/software-development-engineer-amazonapi",
-      "similarity": 76,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
     },
     {
       "id": "apple:200684394",
@@ -203,20 +147,6 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "apple:200701920",
-      "company": "Apple",
-      "title": "Senior Software Engineer, ACDI",
-      "type": "SWE",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-19",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701920/senior-software-engineer-acdi",
-      "similarity": 76,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
-    },
-    {
       "id": "apple:200702578",
       "company": "Apple",
       "title": "Software Development Engineer in Test",
@@ -245,46 +175,116 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "amazon:10633909",
+      "id": "amazon:10636899",
       "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
+      "title": "Software Development Engineer, AWS Central SDE Team",
       "type": "SDE",
       "location": "Seattle, Washington, USA",
       "location_unverified": false,
-      "posted": "2026-12-19",
+      "posted": "2026-12-23",
       "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure",
+      "url": "https://www.amazon.jobs/en/jobs/10636899/software-development-engineer-aws-central-sde-team",
       "similarity": 75,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
     },
     {
-      "id": "amazon:10633910",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
+      "id": "apple:200699913",
+      "company": "Apple",
+      "title": "Site Reliability Engineer — Insight Team",
+      "type": "SRE/DevOps",
+      "location": "Shanghai",
       "location_unverified": false,
-      "posted": "2026-12-19",
+      "posted": "2026-12-21",
       "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633910/software-development-engineer-amazonapi-infrastructure",
+      "url": "https://jobs.apple.com/en-us/details/200699913/site-reliability-engineer-insight-team",
       "similarity": 75,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
     },
     {
-      "id": "amazon:10633911",
-      "company": "Amazon",
-      "title": "Software Development Engineer, AmazonAPI Infrastructure ",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
+      "id": "apple:200699917",
+      "company": "Apple",
+      "title": "Site Reliability Engineer — Insight Team",
+      "type": "SRE/DevOps",
+      "location": "Shanghai",
       "location_unverified": false,
-      "posted": "2026-12-19",
+      "posted": "2026-12-21",
       "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633911/software-development-engineer-amazonapi-infrastructure",
+      "url": "https://jobs.apple.com/en-us/details/200699917/site-reliability-engineer-insight-team",
       "similarity": 75,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19"
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "apple:200702260",
+      "company": "Apple",
+      "title": "Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software",
+      "type": "SWE",
+      "location": "Sunnyvale",
+      "location_unverified": false,
+      "posted": "2026-12-23",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200702260/sr-software-engineer-spatial-media-frameworks-vision-products-software",
+      "similarity": 75,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "id": "salesforce:JR372520",
+      "company": "Salesforce",
+      "title": "Software Engineering SMTS-SDET",
+      "type": "QA/SDET",
+      "location": "2 Locations",
+      "location_unverified": true,
+      "posted": "2026-12-24",
+      "salary": null,
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-SMTS-SDET_JR372520",
+      "similarity": 75,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "id": "salesforce:JR373274",
+      "company": "Salesforce",
+      "title": "Software Engineer SMTS",
+      "type": "SWE",
+      "location": "3 Locations",
+      "location_unverified": true,
+      "posted": "2026-12-23",
+      "salary": "$149k–$246k",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274",
+      "similarity": 75,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "airbnb:8502470",
+      "company": "Airbnb",
+      "title": "Senior Backend Engineer, GraphQL",
+      "type": "Backend",
+      "location": "United States - Remote",
+      "location_unverified": false,
+      "posted": "2026-12-21",
+      "salary": null,
+      "url": "https://careers.airbnb.com/positions/8502470?gh_jid=8502470",
+      "similarity": 74,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "airwallex:d943812b-edf6-4f92-bce3-1bbab2d8a480",
+      "company": "Airwallex",
+      "title": "Senior Software Engineer, AI Tooling",
+      "type": "SWE",
+      "location": "US - San Francisco",
+      "location_unverified": false,
+      "posted": "2026-12-24",
+      "salary": "$200k–$250k",
+      "url": "https://jobs.ashbyhq.com/airwallex/d943812b-edf6-4f92-bce3-1bbab2d8a480",
+      "similarity": 74,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
     }
   ]
 }
