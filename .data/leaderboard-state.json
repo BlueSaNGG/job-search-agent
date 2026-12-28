@@ -1,5 +1,5 @@
 {
-  "slot": "2026-12-26",
+  "slot": "2026-12-27",
   "entries": [
     {
       "id": "apple:200679060",
@@ -784,6 +784,20 @@
       "similarity": 71,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
+    },
+    {
+      "id": "microsoft:1970393557021741",
+      "company": "Microsoft",
+      "title": "Software Engineer II, Minecraft",
+      "type": "SWE",
+      "location": "Redmond, WA, US",
+      "location_unverified": false,
+      "posted": "2026-12-27",
+      "salary": "$102k–$219k",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557021741",
+      "similarity": 71,
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27"
     },
     {
       "id": "waymo:8504748",
