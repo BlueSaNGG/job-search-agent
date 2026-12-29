@@ -1,25 +1,11 @@
 {
-  "slot": "2026-12-27",
+  "slot": "2026-12-28",
   "window": {
-    "from": "2026-12-21",
-    "to": "2026-12-27"
+    "from": "2026-12-22",
+    "to": "2026-12-28"
   },
-  "generated_at": "2026-12-27T19:20:14-06:00",
+  "generated_at": "2026-12-28T19:14:20-06:00",
   "entries": [
-    {
-      "id": "apple:200679060",
-      "company": "Apple",
-      "title": "Senior Software Platform Engineer, Apple Pay",
-      "type": "Infra/Platform",
-      "location": "New York City",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200679060/senior-software-platform-engineer-apple-pay",
-      "similarity": 79,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
     {
       "id": "apple:200702583",
       "company": "Apple",
@@ -75,20 +61,6 @@
       "similarity": 77,
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23"
-    },
-    {
-      "id": "apple:200684394",
-      "company": "Apple",
-      "title": "Functional Integration Engineer - Software Engineer",
-      "type": "SWE",
-      "location": "Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200684394/functional-integration-engineer-software-engineer",
-      "similarity": 76,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
     },
     {
       "id": "apple:200698978",
@@ -189,32 +161,18 @@
       "last_seen": "2026-12-23"
     },
     {
-      "id": "apple:200699913",
-      "company": "Apple",
-      "title": "Site Reliability Engineer — Insight Team",
-      "type": "SRE/DevOps",
-      "location": "Shanghai",
+      "id": "amazon:10637849",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Fleet Telematics and Traceability",
+      "type": "SDE",
+      "location": "Bellevue, Washington, USA",
       "location_unverified": false,
-      "posted": "2026-12-21",
+      "posted": "2026-12-28",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699913/site-reliability-engineer-insight-team",
+      "url": "https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability",
       "similarity": 75,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "apple:200699917",
-      "company": "Apple",
-      "title": "Site Reliability Engineer — Insight Team",
-      "type": "SRE/DevOps",
-      "location": "Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699917/site-reliability-engineer-insight-team",
-      "similarity": 75,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "apple:200702260",
@@ -259,20 +217,6 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "airbnb:8502470",
-      "company": "Airbnb",
-      "title": "Senior Backend Engineer, GraphQL",
-      "type": "Backend",
-      "location": "United States - Remote",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://careers.airbnb.com/positions/8502470?gh_jid=8502470",
-      "similarity": 74,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
       "id": "airwallex:d943812b-edf6-4f92-bce3-1bbab2d8a480",
       "company": "Airwallex",
       "title": "Senior Software Engineer, AI Tooling",
@@ -285,6 +229,62 @@
       "similarity": 74,
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24"
+    },
+    {
+      "id": "amazon:10637003",
+      "company": "Amazon",
+      "title": "Software Dev Engineer II - AMZ9956913",
+      "type": "SDE",
+      "location": "Tempe, Arizona, USA",
+      "location_unverified": false,
+      "posted": "2026-12-23",
+      "salary": "$144k–$194k",
+      "url": "https://www.amazon.jobs/en/jobs/10637003/software-dev-engineer-ii-amz9956913",
+      "similarity": 74,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "id": "amazon:10637092",
+      "company": "Amazon",
+      "title": "Software Development Engineer III, Controllership Engineering",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-23",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10637092/software-development-engineer-iii-controllership-engineering",
+      "similarity": 74,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "id": "amazon:10637370",
+      "company": "Amazon",
+      "title": "Senior Software Development Engineer, AZA",
+      "type": "SDE",
+      "location": "Bellevue, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-24",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10637370/senior-software-development-engineer-aza",
+      "similarity": 74,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "amazon:10638100",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Prime Air",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-28",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10638100/software-development-engineer-ii-prime-air",
+      "similarity": 74,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     }
   ]
 }

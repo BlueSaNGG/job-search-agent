@@ -1,20 +1,6 @@
 {
-  "slot": "2026-12-27",
+  "slot": "2026-12-28",
   "entries": [
-    {
-      "id": "apple:200679060",
-      "company": "Apple",
-      "title": "Senior Software Platform Engineer, Apple Pay",
-      "type": "Infra/Platform",
-      "location": "New York City",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200679060/senior-software-platform-engineer-apple-pay",
-      "similarity": 79,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
     {
       "id": "apple:200702583",
       "company": "Apple",
@@ -70,20 +56,6 @@
       "similarity": 77,
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23"
-    },
-    {
-      "id": "apple:200684394",
-      "company": "Apple",
-      "title": "Functional Integration Engineer - Software Engineer",
-      "type": "SWE",
-      "location": "Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200684394/functional-integration-engineer-software-engineer",
-      "similarity": 76,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
     },
     {
       "id": "apple:200698978",
@@ -184,32 +156,18 @@
       "last_seen": "2026-12-23"
     },
     {
-      "id": "apple:200699913",
-      "company": "Apple",
-      "title": "Site Reliability Engineer — Insight Team",
-      "type": "SRE/DevOps",
-      "location": "Shanghai",
+      "id": "amazon:10637849",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Fleet Telematics and Traceability",
+      "type": "SDE",
+      "location": "Bellevue, Washington, USA",
       "location_unverified": false,
-      "posted": "2026-12-21",
+      "posted": "2026-12-28",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699913/site-reliability-engineer-insight-team",
+      "url": "https://www.amazon.jobs/en/jobs/10637849/software-development-engineer-fleet-telematics-and-traceability",
       "similarity": 75,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "apple:200699917",
-      "company": "Apple",
-      "title": "Site Reliability Engineer — Insight Team",
-      "type": "SRE/DevOps",
-      "location": "Shanghai",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200699917/site-reliability-engineer-insight-team",
-      "similarity": 75,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "apple:200702260",
@@ -254,20 +212,6 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "airbnb:8502470",
-      "company": "Airbnb",
-      "title": "Senior Backend Engineer, GraphQL",
-      "type": "Backend",
-      "location": "United States - Remote",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://careers.airbnb.com/positions/8502470?gh_jid=8502470",
-      "similarity": 74,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
       "id": "airwallex:d943812b-edf6-4f92-bce3-1bbab2d8a480",
       "company": "Airwallex",
       "title": "Senior Software Engineer, AI Tooling",
@@ -280,62 +224,6 @@
       "similarity": 74,
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24"
-    },
-    {
-      "id": "amazon:10632907",
-      "company": "Amazon",
-      "title": "Software Development Engineer, EC2 Instance Networking",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10632907/software-development-engineer-ec2-instance-networking",
-      "similarity": 74,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10632927",
-      "company": "Amazon",
-      "title": "Sr. Software Dev Engineer, Redshift Distributed Systems",
-      "type": "SDE",
-      "location": "East Palo Alto, California, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10632927/sr-software-dev-engineer-redshift-distributed-systems",
-      "similarity": 74,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10634727",
-      "company": "Amazon",
-      "title": "Software Dev Engineer II, Access Management Services, Amazon Foundational Security Services",
-      "type": "SDE",
-      "location": "San Diego, California, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10634727/software-dev-engineer-ii-access-management-services-amazon-foundational-security-services",
-      "similarity": 74,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10634917",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Data Analytics Integration AI and Platform Excellence",
-      "type": "SDE",
-      "location": "New York, New York, USA",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence",
-      "similarity": 74,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
     },
     {
       "id": "amazon:10637003",
@@ -380,6 +268,20 @@
       "last_seen": "2026-12-24"
     },
     {
+      "id": "amazon:10638100",
+      "company": "Amazon",
+      "title": "Software Development Engineer II, Prime Air",
+      "type": "SDE",
+      "location": "Seattle, Washington, USA",
+      "location_unverified": false,
+      "posted": "2026-12-28",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10638100/software-development-engineer-ii-prime-air",
+      "similarity": 74,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    {
       "id": "apple:200700709",
       "company": "Apple",
       "title": "Software Engineer, Data Services, IS&T Ai & Data Platforms",
@@ -420,62 +322,6 @@
       "similarity": 74,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
-    },
-    {
-      "id": "salesforce:JR373412",
-      "company": "Salesforce",
-      "title": "Software Engineer",
-      "type": "SWE",
-      "location": "New York - New York",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": "$173k–$286k",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineering_JR373412",
-      "similarity": 74,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10633881",
-      "company": "Amazon",
-      "title": "Sr. Software Development Engineer, Alexa Personal Agents",
-      "type": "SDE",
-      "location": "Irvine, California, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633881/sr-software-development-engineer-alexa-personal-agents",
-      "similarity": 73,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10634297",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Ads AI Core Infra",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra",
-      "similarity": 73,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10634672",
-      "company": "Amazon",
-      "title": "Software Development Engineer - Amazon MSK, Managed Streaming for Kafka",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10634672/software-development-engineer-amazon-msk-managed-streaming-for-kafka",
-      "similarity": 73,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
     },
     {
       "id": "amazon:10635312",
@@ -548,46 +394,18 @@
       "last_seen": "2026-12-24"
     },
     {
-      "id": "amazon:10633875",
+      "id": "amazon:10627420",
       "company": "Amazon",
-      "title": "Sr Software Development Engineer, Network Capacity - Bandwidth Assurance",
+      "title": "Senior Software Development Engineer, Kinesis Data Streams",
       "type": "SDE",
-      "location": "Seattle, Washington, USA",
+      "location": "Santa Monica, California, USA",
       "location_unverified": false,
-      "posted": "2026-12-21",
+      "posted": "2026-12-28",
       "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10633875/sr-software-development-engineer-network-capacity-bandwidth-assurance",
+      "url": "https://www.amazon.jobs/en/jobs/10627420/senior-software-development-engineer-kinesis-data-streams",
       "similarity": 72,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10634677",
-      "company": "Amazon",
-      "title": "Software Development Engineer II, PowerGrid",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10634677/software-development-engineer-ii-powergrid",
-      "similarity": 72,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10634811",
-      "company": "Amazon",
-      "title": "Sr. Software Development Engineer - Amazon Redshift, Query Processing",
-      "type": "SDE",
-      "location": "East Palo Alto, California, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10634811/sr-software-development-engineer-amazon-redshift-query-processing",
-      "similarity": 72,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "amazon:10635999",
@@ -646,20 +464,6 @@
       "last_seen": "2026-12-24"
     },
     {
-      "id": "apple:200695836",
-      "company": "Apple",
-      "title": "Sr Software Engineer (Fullstack Java), eBusiness Services",
-      "type": "Full-stack",
-      "location": "Sunnyvale",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200695836/sr-software-engineer-fullstack-java-ebusiness-services",
-      "similarity": 72,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
       "id": "apple:200702844",
       "company": "Apple",
       "title": "Wireless Software Development Engineer, Wireless Technologies & Ecosystems",
@@ -688,60 +492,18 @@
       "last_seen": "2026-12-23"
     },
     {
-      "id": "waymo:8347361",
-      "company": "Waymo",
-      "title": "Senior Software Engineer, Fleet Optimization",
-      "type": "SWE",
-      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8347361",
-      "similarity": 72,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10631667",
+      "id": "amazon:10633775",
       "company": "Amazon",
-      "title": "Software Dev Engineer III - AWS Interactive Video Service, Media Foundations",
+      "title": "Software Development Engineer, Alexa International",
       "type": "SDE",
-      "location": "San Francisco, California, USA",
+      "location": "Bellevue, Washington, USA",
       "location_unverified": false,
-      "posted": "2026-12-21",
+      "posted": "2026-12-28",
       "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10631667/software-dev-engineer-iii-aws-interactive-video-service-media-foundations",
+      "url": "https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international",
       "similarity": 71,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10634062",
-      "company": "Amazon",
-      "title": "Sr. Software Development Engineer, Provisioning and Monitoring, Trainium Systems",
-      "type": "SDE",
-      "location": "Austin, Texas, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10634062/sr-software-development-engineer-provisioning-and-monitoring-trainium-systems",
-      "similarity": 71,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10634416",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Amazon Brand Stores",
-      "type": "SDE",
-      "location": "New York, New York, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10634416/software-development-engineer-amazon-brand-stores",
-      "similarity": 71,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "amazon:10634417",
@@ -800,20 +562,6 @@
       "last_seen": "2026-12-27"
     },
     {
-      "id": "waymo:8504748",
-      "company": "Waymo",
-      "title": "Software Engineer, Motion Control",
-      "type": "SWE",
-      "location": "Mountain View, CA, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8504748",
-      "similarity": 71,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
       "id": "amazon:10634061",
       "company": "Amazon",
       "title": "Software Development Engineer, Server Platform Software, Trainium Systems",
@@ -870,34 +618,6 @@
       "last_seen": "2026-12-24"
     },
     {
-      "id": "coinbase:8508296",
-      "company": "Coinbase",
-      "title": "Senior Threat Intelligence Platform Engineer",
-      "type": "Infra/Platform",
-      "location": "Remote - USA",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
-      "similarity": 70,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "amazon:10630224",
-      "company": "Amazon",
-      "title": "Software Development Engineer, Glacier",
-      "type": "SDE",
-      "location": "Seattle, Washington, USA",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://www.amazon.jobs/en/jobs/10630224/software-development-engineer-glacier",
-      "similarity": 69,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
-    },
-    {
       "id": "amazon:10631665",
       "company": "Amazon",
       "title": "Software Development Engineer II, Video Edge, Amazon Interactive Video Service",
@@ -924,6 +644,20 @@
       "similarity": 69,
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22"
+    },
+    {
+      "id": "perplexity:7e730968-12e8-44b6-a8d6-2b9dbfeff725",
+      "company": "Perplexity",
+      "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+      "type": "SWE",
+      "location": "San Francisco",
+      "location_unverified": false,
+      "posted": "2026-12-28",
+      "salary": "$220k–$405k",
+      "url": "https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725",
+      "similarity": 69,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "amazon:10635341",
@@ -966,20 +700,6 @@
       "similarity": 67,
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-23"
-    },
-    {
-      "id": "microsoft:1970393557140515",
-      "company": "Microsoft",
-      "title": "Senior Software Engineer",
-      "type": "SWE",
-      "location": "Redmond, WA, US",
-      "location_unverified": false,
-      "posted": "2026-12-21",
-      "salary": null,
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140515",
-      "similarity": 61,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
     }
   ]
 }
