@@ -1,53 +1,11 @@
 {
-  "slot": "2026-12-28",
+  "slot": "2026-12-29",
   "window": {
-    "from": "2026-12-22",
-    "to": "2026-12-28"
+    "from": "2026-12-23",
+    "to": "2026-12-29"
   },
-  "generated_at": "2026-12-28T19:14:20-06:00",
+  "generated_at": "2026-12-29T19:16:13-06:00",
   "entries": [
-    {
-      "id": "apple:200702583",
-      "company": "Apple",
-      "title": "Job Title Software Development Engineer in Test - Charging & Inductive Power",
-      "type": "QA/SDET",
-      "location": "San Diego",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200702583/job-title-software-development-engineer-in-test-charging-inductive-power",
-      "similarity": 78,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "apple:200700248",
-      "company": "Apple",
-      "title": " Software Development Engineer in Test - Energy Technologies",
-      "type": "QA/SDET",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200700248/software-development-engineer-in-test-energy-technologies",
-      "similarity": 77,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "apple:200702418",
-      "company": "Apple",
-      "title": "Compute Runtime Software Engineer",
-      "type": "SWE",
-      "location": "Seattle",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200702418/compute-runtime-software-engineer",
-      "similarity": 77,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
     {
       "id": "apple:200702834",
       "company": "Apple",
@@ -77,74 +35,32 @@
       "last_seen": "2026-12-23"
     },
     {
-      "id": "apple:200700004",
-      "company": "Apple",
-      "title": "Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure",
-      "type": "SRE/DevOps",
-      "location": "Sunnyvale",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200700004/senior-site-reliability-engineer-cloud-platform-ml-infrastructure",
-      "similarity": 76,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "apple:200700715",
-      "company": "Apple",
-      "title": "Software Engineer - ETL Platform, IS&T Ai & Data Platforms",
+      "id": "lyft:9003091002",
+      "company": "Lyft",
+      "title": "Software Engineer",
       "type": "SWE",
-      "location": "Shanghai",
+      "location": "San Francisco, CA",
       "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200700715/software-engineer-etl-platform-is-t-ai-data-platforms",
+      "posted": "2026-12-30",
+      "salary": "$194k–$210k",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002",
       "similarity": 76,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
     },
     {
-      "id": "apple:200701849",
-      "company": "Apple",
-      "title": "Sr Software Engineer (Security) - AI & Data Platforms (AiDP)",
-      "type": "SWE",
-      "location": "Austin",
+      "id": "amazon:10633493",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Global Connectivity and Infrastructure Delivery (GCID), DevLabs",
+      "type": "SDE",
+      "location": "Denver, Colorado, USA",
       "location_unverified": false,
-      "posted": "2026-12-22",
+      "posted": "2026-12-29",
       "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200701849/sr-software-engineer-security-ai-data-platforms-aidp",
-      "similarity": 76,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "apple:200702578",
-      "company": "Apple",
-      "title": "Software Development Engineer in Test",
-      "type": "QA/SDET",
-      "location": "Cupertino",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://jobs.apple.com/en-us/details/200702578/software-development-engineer-in-test",
-      "similarity": 76,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "doordash:8506755",
-      "company": "DoorDash",
-      "title": "Senior Software Engineer, Deploy Platform",
-      "type": "SWE",
-      "location": "New York City, NY",
-      "location_unverified": false,
-      "posted": "2026-12-22",
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506755",
-      "similarity": 76,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
+      "url": "https://www.amazon.jobs/en/jobs/10633493/software-development-engineer-global-connectivity-and-infrastructure-delivery-gcid-devlabs",
+      "similarity": 75,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
     },
     {
       "id": "amazon:10636899",
@@ -175,6 +91,34 @@
       "last_seen": "2026-12-28"
     },
     {
+      "id": "amazon:10638298",
+      "company": "Amazon",
+      "title": "Software Development Engineer - Robotics Ground Truth and Data, Fauna",
+      "type": "SDE",
+      "location": "New York, New York, USA",
+      "location_unverified": false,
+      "posted": "2026-12-29",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna",
+      "similarity": 75,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "apple:200675445",
+      "company": "Apple",
+      "title": "Software Engineer - Generative AI & ML",
+      "type": "SWE",
+      "location": "Shanghai",
+      "location_unverified": false,
+      "posted": "2026-12-29",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200675445/software-engineer-generative-ai-ml",
+      "similarity": 75,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    {
       "id": "apple:200702260",
       "company": "Apple",
       "title": "Sr. Software Engineer-Spatial Media Frameworks, Vision Products Software",
@@ -203,20 +147,6 @@
       "last_seen": "2026-12-23"
     },
     {
-      "id": "salesforce:JR373274",
-      "company": "Salesforce",
-      "title": "Software Engineer SMTS",
-      "type": "SWE",
-      "location": "3 Locations",
-      "location_unverified": true,
-      "posted": "2026-12-23",
-      "salary": "$149k–$246k",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274",
-      "similarity": 75,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22"
-    },
-    {
       "id": "airwallex:d943812b-edf6-4f92-bce3-1bbab2d8a480",
       "company": "Airwallex",
       "title": "Senior Software Engineer, AI Tooling",
@@ -229,6 +159,20 @@
       "similarity": 74,
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24"
+    },
+    {
+      "id": "amazon:10623535",
+      "company": "Amazon",
+      "title": "Software Development Engineer II",
+      "type": "SDE",
+      "location": "Sunnyvale, California, USA",
+      "location_unverified": false,
+      "posted": "2026-12-29",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10623535/software-development-engineer-ii",
+      "similarity": 74,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
     },
     {
       "id": "amazon:10637003",
@@ -285,6 +229,62 @@
       "similarity": 74,
       "first_seen": "2026-12-28",
       "last_seen": "2026-12-28"
+    },
+    {
+      "id": "apple:200702797",
+      "company": "Apple",
+      "title": "Software Engineer, Commerce Engineering",
+      "type": "SWE",
+      "location": "Seattle",
+      "location_unverified": false,
+      "posted": "2026-12-23",
+      "salary": null,
+      "url": "https://jobs.apple.com/en-us/details/200702797/software-engineer-commerce-engineering",
+      "similarity": 74,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "id": "airwallex:6e884138-9e2b-441d-864f-a57945fdea4e",
+      "company": "Airwallex",
+      "title": "Senior Software Engineer, Growth",
+      "type": "SWE",
+      "location": "US - San Francisco",
+      "location_unverified": false,
+      "posted": "2026-12-29",
+      "salary": "$158k–$225k",
+      "url": "https://jobs.ashbyhq.com/airwallex/6e884138-9e2b-441d-864f-a57945fdea4e",
+      "similarity": 73,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "airwallex:bb4b0d82-a68f-4949-9357-dc79a3636ab9",
+      "company": "Airwallex",
+      "title": "Senior Software Engineer, Growth",
+      "type": "SWE",
+      "location": "US - Seattle",
+      "location_unverified": false,
+      "posted": "2026-12-29",
+      "salary": "$158k–$225k",
+      "url": "https://jobs.ashbyhq.com/airwallex/bb4b0d82-a68f-4949-9357-dc79a3636ab9",
+      "similarity": 73,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    },
+    {
+      "id": "amazon:10637002",
+      "company": "Amazon",
+      "title": "Software Dev Engineer II - AMZ10564033",
+      "type": "SDE",
+      "location": "Denver, Colorado, USA",
+      "location_unverified": false,
+      "posted": "2026-12-23",
+      "salary": "$144k–$194k",
+      "url": "https://www.amazon.jobs/en/jobs/10637002/software-dev-engineer-ii-amz10564033",
+      "similarity": 73,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23"
     }
   ]
 }
