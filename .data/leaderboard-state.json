@@ -1,5 +1,5 @@
 {
-  "slot": "2026-12-31",
+  "slot": "2027-01-01",
   "entries": [
     {
       "id": "lyft:9003091002",
@@ -436,6 +436,20 @@
       "last_seen": "2026-12-28"
     },
     {
+      "id": "amazon:10635424",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Textract Engineering",
+      "type": "SDE",
+      "location": "Bellevue, Washington, USA",
+      "location_unverified": false,
+      "posted": "2027-01-01",
+      "salary": null,
+      "url": "https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering",
+      "similarity": 71,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "amazon:10639357",
       "company": "Amazon",
       "title": "Front-End Engineer II - AMZ10608668",
@@ -478,6 +492,20 @@
       "last_seen": "2026-12-27"
     },
     {
+      "id": "microsoft:1970393557145090",
+      "company": "Microsoft",
+      "title": "Senior Software Engineer",
+      "type": "SWE",
+      "location": "Redmond, WA, US",
+      "location_unverified": false,
+      "posted": "2026-12-29",
+      "salary": "$120k–$261k",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557145090",
+      "similarity": 71,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "perplexity:941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
       "company": "Perplexity",
       "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
@@ -518,6 +546,20 @@
       "similarity": 70,
       "first_seen": "2026-12-30",
       "last_seen": "2026-12-30"
+    },
+    {
+      "id": "microsoft:1970393557168126",
+      "company": "Microsoft",
+      "title": "Senior Software Engineer--M365 Routing team",
+      "type": "SWE",
+      "location": "Suzhou, Jiangsu, CN; Shanghai, Shanghai, CN",
+      "location_unverified": false,
+      "posted": "2026-12-29",
+      "salary": null,
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557168126",
+      "similarity": 70,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01"
     },
     {
       "id": "roblox:8042572",
